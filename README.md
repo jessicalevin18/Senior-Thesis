@@ -16,7 +16,13 @@ This README will contain the overall steps in my news media analysis.
 ### How to run model. It is configured to be run in the terminal. After cloning the repo, run
 
 ```
-python3
+cd Text-Classification
+python3 frame_classifyer.py
+python3 apply_model.py
+```
+
+```
+cd Data-Collection
 ```
 
 
