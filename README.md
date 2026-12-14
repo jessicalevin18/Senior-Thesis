@@ -21,7 +21,7 @@ For the data science portion of my thesis, I will be conducting a news media ana
   ```
   copy([...document.querySelectorAll('#search a:has(h3)')].map(a => a.href).join('\n'))
   ```
-- After filtering out unrelated articles, I obtain a list of article URLs. This list of URLS is *here*
+- After filtering out unrelated articles, I obtain a list of article URLs. This list of URLS is [URL_input.csv](Data-Collection/URL_input.csv)
 #### B) Run Scraper
 - To run the scraper on the list of URLs in the terminal, after cloning this repo, run
    - where "URL_input.csv" and "articles_output.csv" can be swapped out for preferred name of input and output files.
@@ -37,7 +37,7 @@ python3 scrape_articles.py URL_input.csv articles_output.csv
 ### 2. Text classification: Model testing, training, and applying
 #### A) First, I had labeled 40 articles, 20 selected randomly from each time period
 - 1 indicates background info, 2 is reciprocity, and 3 is resource scarcity framing
-- My hand labeled paragraphs can be found here
+- My hand labeled paragraphs are in the file [labeled.csv](Frame-Classification/labeled.csv)
 
 #### B) Next I trained and tested the frame classifier
 - Run logistic regression model with this command
@@ -46,7 +46,7 @@ python3 scrape_articles.py URL_input.csv articles_output.csv
 cd Frame-Classification
 python3 test_train.py labeled.csv
 ```
-- The model then outputs a csv with the TRUE and FALSE predictions for both the training and test split here
+- The model then outputs a csv with the TRUE and FALSE predictions for both the training and test split (here)[labeled.csv](Frame-Classification/predictions_all.csv)
 #### C) Apply model to the rest of the articles
 - Finally I applied the model to the rest of the paragraphs with this command
    - "new_paragraphs.csv" is the rest of the paragraphs in the corpus, "new_predictions.csv" is the name of the output file
@@ -60,4 +60,5 @@ python3 apply_model.py new_paragraphs.csv new_predictions.csv
 #### B) hand label prominent voices in the media
   - I used R to find how many names were mentioned in at least two different news media articles. Then I googled the names of the people and noted their occupation in people.csv. 
 #### C) Overall Analysis in R
-  - Using the "overall_analysis.csv" file in R, I cleaned, organized and visualized the data.
+  - Using the (News_Media_Analysis)[R-Analysis/News_Media_Analysis.Rmd] file in R, I cleaned, organized and visualized the data.
+  - The knitted PDF is (here)[R-Analysis/Knitted_R_File.pdf]
