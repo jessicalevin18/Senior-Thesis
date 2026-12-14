@@ -13,7 +13,11 @@ This README will contain the overall steps in my news media analysis.
 #### 2. Text classification: Model testing, training, and applying
 #### 3. Analyze frames and key words and visualize results in R
 
-### How to run model. It is configured to be run in the terminal. After 
+### How to run model. It is configured to be run in the terminal. After cloning the repo, run
+
+```
+python3
+```
 
 
 ### Organization Plan
