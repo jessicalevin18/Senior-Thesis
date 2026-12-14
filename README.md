@@ -2,9 +2,19 @@
 
  (in progress...) 
  
-For the data science portion of my thesis, I will be conducting a media analysis on framing or dimensions. The purpose is to see how the media has framed the issue of foreign healthcare access in Argentina.
+For the data science portion of my thesis, I will be conducting a news media analysis. The purpose is to see how the news media has framed migrant healthcare access in Argentina.
 
 These are the steps of the process, including the files and organization. Each script will have a detailed README.md at the top. 
+
+This README will contain the overall steps in my news media analysis. 
+
+### Overview
+#### 1. Data Collection and Database Building
+#### 2. Text classification: Model testing, training, and applying
+#### 3. Analyze frames and key words and visualize results in R
+
+### How to run model. It is configured to be run in the terminal. After 
+
 
 ### Organization Plan
 To keep everything organized, I will use multiple folders for each step of the process. However this README.md (as of now) will be where I detail everything. 
