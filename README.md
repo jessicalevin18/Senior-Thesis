@@ -8,12 +8,41 @@ These are the steps of the process, including the files and organization. Each s
 
 This README will contain the overall steps in my news media analysis. 
 
-### Overview
-#### 1. Data Collection and Database Building
+### Overview of Each Step 
+#### 1. Data Collection and Database Building (under **Data-Collection** folder)
 #### 2. Text classification: Model testing, training, and applying
 #### 3. Analyze frames and key words and visualize results in R
 
-### How to run model. It is configured to be run in the terminal. After cloning the repo, run
+
+
+### Details of Each Step 
+#### 1. Data Collection and Database Building (under **Data-Collection** folder)
+##### A) Collecting Articles
+- To build a list of URLS, I will use these queries:
+  -  site:[SITE NAME] ("MIGRATION KEY WORDS") ("HEALTHCARE KEY WORDS") [TIME FRAME] 
+- On each page I opened developer tools and then used the command to help me more easily copy and paste the list of URLs into a spreadsheet
+  ```
+  copy([...document.querySelectorAll('#search a:has(h3)')].map(a => a.href).join('\n'))
+  ```
+- After filtering out unrelated articles, I obtain a list of article URLs. This list of URLS is *here*
+##### B) Run Scraper
+- To run the scraper in the terminal, after cloning this repo, run (where "URL_input.csv" and "articles_output.csv" can be swapped out for preferred name of input and output files.
+```
+cd Data-Collection
+python3 scrape_articles.py URL_input.csv articles_output.csv
+```
+##### C) Hand Clean
+- I then went though and tested a few articles to make sure everything was correct.
+- I noticed some inconsistencies with dates so I had checked and corrected date too.
+- I also used google sheet scripts to separate articles into paragraphs.
+- Finally, I end up with this *spreadsheet* of all paragraphs
+#### 2. Text classification: Model testing, training, and applying
+#### 3. Analyze frames and key words and visualize results in R
+
+
+### Details 
+
+### How to run model. It is configured to be run in the terminal command line. After cloning the repo, run
 
 ```
 cd Text-Classification
@@ -23,6 +52,7 @@ python3 apply_model.py
 
 ```
 cd Data-Collection
+python3 scrape_articles.py [input].csv [output].csv
 ```
 
 
