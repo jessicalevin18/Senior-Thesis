@@ -58,7 +58,7 @@ python3 apply_model.py new_paragraphs.csv new_predictions.csv
 #### A) Look through articles and label as opinion or straight news reporting.
   - I hand sorted through the 145 articles to pull out articles that were of an opinion piece format and noted their stance for table 3.
 #### B) hand label prominent voices in the media
-  - I used R to find how many names were mentioned in at least two different news media articles. Then I googled the names of the people and noted their occupation in [relevant_people.csv](R-Analysis/Data/relevant_people.csv)
+  - I used R to find how many names were mentioned in at least two different news media articles. Then I googled the names of the people and noted their occupation in [relevant_people.csv](R-Analysis/Data/relavent_people.csv)
 #### C) Overall Analysis in R
   - Using the [News_Media_Analysis](R-Analysis/News_Media_Analysis.Rmd) file in R, I cleaned, organized and visualized the data.
   - The knitted PDF is [here](R-Analysis/Knitted_R_File.pdf)
