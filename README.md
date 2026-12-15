@@ -34,7 +34,7 @@ python3 scrape_articles.py URL_input.csv articles_output.csv
 - I noticed some inconsistencies with dates so I had checked and corrected date too.
 - I also used google sheet scripts to separate articles into paragraphs.
   
-### 2. Text classification: Model testing, training, and applying
+### 2. Frame classification: Model testing, training, and applying
 #### A) First, I had labeled 40 articles, 20 selected randomly from each time period
 - 1 indicates background info, 2 is reciprocity, and 3 is resource scarcity framing
 - My hand labeled paragraphs are in the file [labeled.csv](Frame-Classification/labeled.csv)
@@ -44,9 +44,9 @@ python3 scrape_articles.py URL_input.csv articles_output.csv
    - "labeled.csv" can be swapped for name of hand-labeled paragraphs
 ```
 cd Frame-Classification
-python3 test_train.py labeled.csv
+python3 train_test.py labeled.csv
 ```
-- The model then outputs a csv with the TRUE and FALSE predictions for both the training and test split (here)[labeled.csv](Frame-Classification/predictions_all.csv)
+- The model then outputs a csv that contains which predictions both the training and test split were true or false [predictions_all.csv](Frame-Classification/predictions_all.csv)
 #### C) Apply model to the rest of the articles
 - Finally I applied the model to the rest of the paragraphs with this command
    - "new_paragraphs.csv" is the rest of the paragraphs in the corpus, "new_predictions.csv" is the name of the output file
@@ -56,9 +56,9 @@ python3 apply_model.py new_paragraphs.csv new_predictions.csv
 
 ### 3. Analyze frames and key words and visualize results in R
 #### A) Look through articles and label as opinion or straight news reporting.
-  - I hand sorted through the 145 articles to pull out articles that were of an opinion piece format and noted their stance in the opinions.csv file.
+  - I hand sorted through the 145 articles to pull out articles that were of an opinion piece format and noted their stance for table 3.
 #### B) hand label prominent voices in the media
-  - I used R to find how many names were mentioned in at least two different news media articles. Then I googled the names of the people and noted their occupation in people.csv. 
+  - I used R to find how many names were mentioned in at least two different news media articles. Then I googled the names of the people and noted their occupation in [relevant_people.csv](R-Analysis/relevant_people.csv)
 #### C) Overall Analysis in R
-  - Using the (News_Media_Analysis)[R-Analysis/News_Media_Analysis.Rmd] file in R, I cleaned, organized and visualized the data.
-  - The knitted PDF is (here)[R-Analysis/Knitted_R_File.pdf]
+  - Using the [News_Media_Analysis](R-Analysis/News_Media_Analysis.Rmd) file in R, I cleaned, organized and visualized the data.
+  - The knitted PDF is [here](R-Analysis/Knitted_R_File.pdf)
