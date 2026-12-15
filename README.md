@@ -35,7 +35,7 @@ python3 scrape_articles.py URL_input.csv articles_output.csv
 - I also used google sheet scripts to separate articles into paragraphs.
   
 ### 2. Frame classification: Model testing, training, and applying
-#### A) First, I had labeled 40 articles, 20 selected randomly from each time period
+#### A) First, I hand labeled 40 articles, 20 selected randomly from each time period
 - 1 indicates background info, 2 is reciprocity, and 3 is resource scarcity framing
 - My hand labeled paragraphs are in the file [labeled.csv](Frame-Classification/labeled.csv)
 
